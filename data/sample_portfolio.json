@@ -1,0 +1,134 @@
+{
+  "saas_tenant": {
+    "office_id": "OFF-OM-001",
+    "office_name": "الركن الذهبي لإدارة الأملاك والوساطة العقارية",
+    "wilayah": "السيب - محافظة مسقط",
+    "brokerage_license_no": "OM-MHU-2026-8841",
+    "trial_days_remaining": 20,
+    "subscription_tier": "ENTERPRISE_TRIAL"
+  },
+  "properties": [
+    {
+      "unit_id": "PROP-101",
+      "building_name": "بناية النور السكنية التجارية",
+      "location": "الحيل الشمالية - السيب",
+      "unit_number": "محل رقم 4 (الدور الأرضي)",
+      "property_type": "COMMERCIAL",
+      "owner": {
+        "id": "OWN-01",
+        "name": "سالم بن حمد المحروقي",
+        "commission_rate": 0.05,
+        "management_contract_ref": "MGT-2026-014"
+      },
+      "tenant": {
+        "name": "شركة الأفق للتجارة والمقاولات ش.م.م",
+        "cr_number": "1345890",
+        "phone": "96891234567"
+      },
+      "lease": {
+        "monthly_rent_omr": 450.000,
+        "security_deposit_omr": 450.000,
+        "handover_photos_verified": true,
+        "start_date": "2026-04-05",
+        "end_date": "2027-04-04",
+        "municipality_registered": true,
+        "municipal_receipt_no": "ANJAZ-99210"
+      },
+      "pdc_cheques": [
+        {
+          "cheque_no": "CHQ-4011",
+          "bank": "بنك مسقط",
+          "due_date": "2026-12-05",
+          "amount_omr": 472.500,
+          "status": "CLEARED"
+        },
+        {
+          "cheque_no": "CHQ-4012",
+          "bank": "بنك مسقط",
+          "due_date": "2027-01-03",
+          "amount_omr": 472.500,
+          "status": "DUE_SOON"
+        }
+      ]
+    },
+    {
+      "unit_id": "PROP-102",
+      "building_name": "بناية النور السكنية التجارية",
+      "location": "الحيل الشمالية - السيب",
+      "unit_number": "شقة 202 (الدور الثاني)",
+      "property_type": "RESIDENTIAL",
+      "owner": {
+        "id": "OWN-01",
+        "name": "سالم بن حمد المحروقي",
+        "commission_rate": 0.05,
+        "management_contract_ref": "MGT-2026-014"
+      },
+      "tenant": {
+        "name": "أحمد بن سعيد البلوشي",
+        "civil_id": "19482710",
+        "phone": "96899887766"
+      },
+      "lease": {
+        "monthly_rent_omr": 260.000,
+        "security_deposit_omr": 260.000,
+        "handover_photos_verified": true,
+        "start_date": "2026-12-10",
+        "end_date": "2027-12-09",
+        "municipality_registered": false,
+        "municipal_receipt_no": null
+      },
+      "pdc_cheques": [
+        {
+          "cheque_no": "CHQ-8801",
+          "bank": "البنك الوطني العماني",
+          "due_date": "2026-12-10",
+          "amount_omr": 260.000,
+          "status": "CLEARED"
+        },
+        {
+          "cheque_no": "CHQ-8802",
+          "bank": "البنك الوطني العماني",
+          "due_date": "2027-01-10",
+          "amount_omr": 260.000,
+          "status": "SCHEDULED"
+        }
+      ]
+    },
+    {
+      "unit_id": "PROP-103",
+      "building_name": "مجمع الموالح بلازا",
+      "location": "الموالح الجنوبية - السيب",
+      "unit_number": "مكتب 12 (الدور الأول)",
+      "property_type": "COMMERCIAL",
+      "owner": {
+        "id": "OWN-02",
+        "name": "مؤسسة البدر للاستثمار العقاري",
+        "commission_rate": 0.04,
+        "management_contract_ref": "MGT-2026-029"
+      },
+      "tenant": {
+        "name": "مكتب الرؤية للاستشارات الهندسية",
+        "cr_number": "1198432",
+        "phone": "96892345678"
+      },
+      "lease": {
+        "monthly_rent_omr": 600.000,
+        "security_deposit_omr": 600.000,
+        "handover_photos_verified": true,
+        "start_date": "2026-03-15",
+        "end_date": "2027-03-14",
+        "municipality_registered": true,
+        "municipal_receipt_no": "ANJAZ-87412"
+      },
+      "pdc_cheques": [
+        {
+          "cheque_no": "CHQ-5519",
+          "bank": "بنك صحار الدولي",
+          "due_date": "2026-12-25",
+          "amount_omr": 630.000,
+          "status": "BOUNCED"
+        }
+      ]
+    }
+  ]
+}
