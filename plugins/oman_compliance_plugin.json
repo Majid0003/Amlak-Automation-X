@@ -1,0 +1,37 @@
+{
+  "plugin_id": "OMAN_REAL_ESTATE_PRO_2026",
+  "jurisdiction": "Sultanate of Oman",
+  "currency": {
+    "code": "OMR",
+    "minor_units": 1000,
+    "symbol_ar": "ر.ع"
+  },
+  "tax_rules": {
+    "authority": "جهاز الضرائب العماني",
+    "vat_rates": {
+      "RESIDENTIAL": 0.0,
+      "COMMERCIAL": 0.05,
+      "MIXED_COMMERCIAL": 0.05,
+      "INDUSTRIAL": 0.05
+    }
+  },
+  "municipal_and_judicial_rules": {
+    "portals": ["منصة أنجز - بلدية مسقط", "منصة تنمية - البلديات الإقليمية"],
+    "registration_fee_rate": 0.03,
+    "registration_grace_days": 30,
+    "eviction_notice_legal_days": 90,
+    "eviction_early_warning_days": 100,
+    "cheque_deposit_alert_days": 5,
+    "require_brokerage_license": true,
+    "require_handover_photos_for_deposit": true
+  },
+  "chart_of_accounts": {
+    "1010": "حساب تحصيل الإيجارات والشيكات (أصول)",
+    "2010": "حساب أمانة الملاك - صافي المستحقات (التزامات)",
+    "2020": "أمانات ضريبة القيمة المضافة 5% (التزامات)",
+    "2030": "أمانات رسوم تسجيل العقود البلدية 3% (التزامات)",
+    "2040": "أمانات مبالغ التأمين والضمان (التزامات مستقلة)",
+    "4010": "إيرادات عمولة الإدارة العقارية (إيرادات المكتب)",
+    "5010": "مصاريف الصيانة الموثقة بفواتير (مصروفات)"
+  }
+}
