@@ -1,1 +1,0 @@
-# Amlak-Automation-X
